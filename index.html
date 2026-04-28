@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Money Clarity — Take Control of Your Debt and Become Debt-Free</title>
+  <meta name="description" content="Money Clarity helps you plan, track, and accelerate debt freedom with strategies, calculators, and progress tracking built for real life." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="brand">Money<span>Clarity</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Clarity, strategy, and freedom from debt.</h1>
+        <p>Money Clarity gives you the tools and guidance to understand your debt, choose the right repayment strategy, and finally see real progress every month.</p>
+        <a href="services.html" class="btn btn-primary">Explore Strategies</a>
+        &nbsp;
+        <a href="faq.html" class="btn btn-outline">Read FAQ</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Features built for real progress</h2>
+        <p class="section-subtitle">Everything you need to plan a debt-free path and stay on it.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">📊</div>
+            <h3>Debt Tracking</h3>
+            <p>Keep every balance, rate, and minimum payment in one clear view.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Repayment Strategies</h3>
+            <p>Compare snowball and avalanche methods to find what works for you.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🧮</div>
+            <h3>Smart Calculators</h3>
+            <p>Project payoff dates, interest saved, and the impact of extra payments.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📈</div>
+            <h3>Progress Insights</h3>
+            <p>See visible momentum so you stay motivated month after month.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Insight of the day</h2>
+        <p class="section-subtitle">Loaded dynamically so we can keep our guidance fresh.</p>
+        <div class="dynamic-panel">
+          <div id="dynamic-content" class="dynamic-content">
+            <p class="loading">Loading insight…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Why people choose Money Clarity</h2>
+        <p class="section-subtitle">Three benefits that change how debt feels.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Clarity</h3>
+            <p>Know exactly what you owe, what it costs, and how long it will take.</p>
+          </article>
+          <article class="card">
+            <h3>Control</h3>
+            <p>Make every dollar intentional with a plan that fits your real budget.</p>
+          </article>
+          <article class="card">
+            <h3>Faster Payoff</h3>
+            <p>Choose the strategy that minimizes interest or maximizes momentum.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>Start your journey to debt freedom</h2>
+          <p>Take the first step today. A clear plan beats a perfect plan that never starts.</p>
+          <a href="contact.html" class="btn btn-accent">Get Started</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Money Clarity</strong>
+        <p>Helping people take back control of their finances.</p>
+      </div>
+      <div>
+        <a href="about.html">About</a> · <a href="services.html">Services</a> · <a href="faq.html">FAQ</a> · <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container"><small>© <span id="year"></span> Money Clarity. All rights reserved.</small></div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
